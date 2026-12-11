@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillUp Academy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">
+        🎓 SkillUp <span>Academy</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#learning">Learning</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button class="login-btn">Student</button>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="small-title">WELCOME TO SKILLUP ACADEMY</p>
+
+        <h1>
+            Learn New Skills.<br>
+            <span>Build Your Future.</span>
+        </h1>
+
+        <p>
+            Discover practical courses, learn step by step,
+            practice your skills, and become confident
+            in your future career.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#courses" class="btn">Explore Courses</a>
+            <a href="#learning" class="btn secondary">Start Learning</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <div class="learning-card">
+            <div class="graduation">🎓</div>
+            <h2>Your Future Starts Here</h2>
+            <p>Learn • Practice • Grow</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- COURSES -->
+<section class="courses-section" id="courses">
+
+    <div class="section-heading">
+        <p>OUR LEARNING PATHS</p>
+        <h2>Explore Our Courses</h2>
+        <span>Choose your favorite course and start learning.</span>
+    </div>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <div class="course-icon blue">💻</div>
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS, JavaScript and build websites.</p>
+            <span>Beginner to Advanced</span>
+            <button onclick="openCourse('web')">
+                Start Course →
+            </button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon yellow">🐍</div>
+            <h3>Python Programming</h3>
+            <p>Learn coding, logic, functions and projects.</p>
+            <span>Beginner to Advanced</span>
+            <button onclick="openCourse('python')">
+                Start Course →
+            </button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon pink">📣</div>
+            <h3>Digital Marketing</h3>
+            <p>Master social media, content and marketing.</p>
+            <span>Beginner to Advanced</span>
+            <button onclick="openCourse('marketing')">
+                Start Course →
+            </button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon purple">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>Learn design principles, branding and creativity.</p>
+            <span>Beginner to Advanced</span>
+            <button onclick="openCourse('design')">
+                Start Course →
+            </button>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon green">🌐</div>
+            <h3>Networking & Security</h3>
+            <p>Understand networks, protocols and cybersecurity.</p>
+            <span>Beginner to Advanced</span>
+            <button onclick="openCourse('network')">
+                Start Course →
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LEARNING AREA -->
+<section class="learning-section" id="learning">
+
+    <div class="section-heading">
+        <p>YOUR CLASSROOM</p>
+        <h2>Start Learning</h2>
+        <span>Choose a course to access its lessons.</span>
+    </div>
+
+    <div class="learning-container">
+
+        <aside class="lesson-sidebar">
+            <h3>📚 Course Lessons</h3>
+
+            <div id="lesson-list">
+                <p>Select a course above to see its lessons.</p>
+            </div>
+        </aside>
+
+        <div class="lesson-content">
+
+            <div class="lesson-header">
+                <span class="lesson-label">YOUR LESSON</span>
+                <h2 id="lesson-title">
+                    Welcome to SkillUp Academy
+                </h2>
+            </div>
+
+            <div class="lesson-description" id="lesson-description">
+
+                <div class="welcome-icon">📖</div>
+
+                <h3>Your learning journey begins here!</h3>
+
+                <p>
+                    Select one of our courses to explore
+                    complete lessons, explanations,
+                    examples and practice activities.
+                </p>
+
+            </div>
+
+            <div class="lesson-controls">
+                <button onclick="previousLesson()" id="previous-btn">
+                    ← Previous
+                </button>
+
+                <button onclick="completeLesson()" id="complete-btn">
+                    Mark Complete ✓
+                </button>
+
+                <button onclick="nextLesson()" id="next-btn">
+                    Next Lesson →
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROGRESS -->
+<section class="progress-section">
+
+    <h2>Your Learning Progress</h2>
+
+    <div class="progress-box">
+
+        <div class="progress-info">
+            <span>Completed Lessons</span>
+            <strong id="progress-text">0%</strong>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+
+        <p>Keep learning and achieve your goals!</p>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+
+    <div class="section-heading">
+        <p>ABOUT US</p>
+        <h2>Learn Without Limits</h2>
+    </div>
+
+    <p>
+        SkillUp Academy is an online learning platform
+        designed to help students develop valuable
+        technical and creative skills through
+        structured lessons and practical learning.
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="logo">
+        🎓 SkillUp <span>Academy</span>
+    </div>
+
+    <p>Learn Today. Create Tomorrow.</p>
+
+    <span>© 2026 SkillUp Academy</span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
